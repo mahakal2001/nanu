@@ -7,13 +7,15 @@ export const aboutSection: AboutSectionType = {
   list: {
     title: 'Here are a few technologies I’ve been working with recently:',
     items: [
-      'NextJs',
-      'TailwindCSS',
-      'ExpressJs',
-      'AI/ML',
-      'Prisma',
-      'CSS Animations',
+      'Project Management',
+      'Software Deployment',
+      'Client Communication',
+      'MERN Stack',
+      'Team Coordination',
+      'Git & DevOps',
+      'UI/UX',
+      'Tools: Trello, Slack, GitHub, Figma, Postman',
     ],
   },
-  img: '/vatsal-singh.png',
+  img: '/profile.jpg',
 };
